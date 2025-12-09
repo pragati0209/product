@@ -8,4 +8,4 @@ def test_product_info():
         "Quantity: 10\n"
         "Price: ₹5.5"
     )
-    assert result == expected
+    assert result == expected
